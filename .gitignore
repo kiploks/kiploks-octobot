@@ -1,0 +1,17 @@
+# Config with secrets
+kiploks.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+venv/
+.venv/
+.env
+
+# Export / debug
+export_*.json
+export_octobot_result.json
+*.log
+.idea

@@ -1,0 +1,11 @@
+{
+  "api_url": "https://kiploks.com",
+  "api_token": "",
+  "backtesting_path": "bot1/user/data/GridTradingMode/Buy the dip/backtesting",
+  "top_n": 3,
+  "wfaPeriods": 3,
+  "primary_run_id": "",
+  "wfaISSize": 90,
+  "wfaOOSSize": 30,
+  "skip_already_uploaded": true
+}
